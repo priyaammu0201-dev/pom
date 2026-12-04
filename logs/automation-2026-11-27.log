@@ -1,0 +1,52 @@
+19:29:02.368 [main] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+19:29:23.641 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+19:29:25.543 [main] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+19:29:25.925 [main] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+19:29:27.662 [main] INFO  testCases.TC001_RegistrationPageTest - message created successfully
+19:29:27.662 [main] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+19:29:50.184 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  Command line suite
+
+19:29:53.769 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+19:29:55.287 [main] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+19:29:55.542 [main] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+19:29:57.506 [main] INFO  testCases.TC001_RegistrationPageTest - message created successfully
+19:29:57.506 [main] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+19:32:27.392 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  Command line suite
+
+19:32:31.788 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+19:32:34.106 [main] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+19:32:35.258 [main] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+19:32:38.333 [main] INFO  testCases.TC001_RegistrationPageTest - message created successfully
+19:32:38.333 [main] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+19:38:06.049 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+19:38:07.757 [main] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+19:38:08.365 [main] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+19:38:11.453 [main] INFO  testCases.TC001_RegistrationPageTest - message created successfully
+19:38:11.453 [main] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+19:41:53.942 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+19:44:59.723 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+19:47:35.420 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+19:50:05.525 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+19:51:41.532 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+19:51:43.217 [main] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+19:51:43.858 [main] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+19:51:47.582 [main] INFO  testCases.TC001_RegistrationPageTest - message created successfully
+19:51:47.582 [main] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+19:55:09.588 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\T. prakash Rao\OneDrive\Documents\Selenium framework\pom\CrossBrowser.xml"
+19:55:12.310 [TestNG-tests-1] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+19:55:13.845 [TestNG-tests-1] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+19:55:13.915 [TestNG-tests-2] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+19:55:15.182 [TestNG-tests-1] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+19:55:16.110 [TestNG-tests-2] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+19:55:17.262 [TestNG-tests-2] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+19:55:21.273 [TestNG-tests-2] ERROR testCases.TC001_RegistrationPageTest - testfailed
+19:55:21.276 [TestNG-tests-2] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+19:55:22.160 [TestNG-tests-1] INFO  testCases.TC001_RegistrationPageTest - message created successfully
+19:55:22.160 [TestNG-tests-1] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+20:02:57.868 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\T. prakash Rao\OneDrive\Documents\Selenium framework\pom\CrossBrowser.xml"
+20:03:00.551 [TestNG-tests-2] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+20:03:00.670 [TestNG-tests-1] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+20:03:02.730 [TestNG-tests-2] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+20:03:02.858 [TestNG-tests-1] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****

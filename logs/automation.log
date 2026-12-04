@@ -1,0 +1,38 @@
+23:44:03.963 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\T. prakash Rao\OneDrive\Documents\Selenium framework\pom\docker.xml"
+23:44:12.923 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+23:44:13.969 [main] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+23:44:14.360 [main] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+23:44:16.160 [main] INFO  testCases.TC001_RegistrationPageTest - message created successfully
+23:44:16.160 [main] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+23:44:18.231 [main] INFO  testCases.TC002_LoginPageTest - *****Test execution started*****
+23:44:20.753 [main] INFO  testCases.TC002_LoginPageTest - *****Test execution passed*****
+23:44:20.753 [main] INFO  testCases.TC002_LoginPageTest - ******Execution finished******
+23:44:27.852 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+23:44:30.318 [main] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+23:44:30.523 [main] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+23:44:32.022 [main] INFO  testCases.TC001_RegistrationPageTest - message created successfully
+23:44:32.023 [main] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+23:44:37.164 [main] INFO  testCases.TC002_LoginPageTest - *****Test execution started*****
+23:44:40.218 [main] INFO  testCases.TC002_LoginPageTest - *****Test execution passed*****
+23:44:40.219 [main] INFO  testCases.TC002_LoginPageTest - ******Execution finished******
+23:45:13.558 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\T. prakash Rao\OneDrive\Documents\Selenium framework\pom\Master.xml"
+00:22:22.467 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\T. prakash Rao\OneDrive\Documents\Selenium framework\pom\Master.xml"
+00:23:56.553 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\T. prakash Rao\OneDrive\Documents\Selenium framework\pom\Master.xml"
+00:30:16.031 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\T. prakash Rao\OneDrive\Documents\Selenium framework\pom\Master.xml"
+00:30:25.881 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+00:30:27.183 [main] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+00:30:27.695 [main] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+00:30:30.863 [main] INFO  testCases.TC001_RegistrationPageTest - message created successfully
+00:30:30.863 [main] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+00:30:33.448 [main] INFO  testCases.TC002_LoginPageTest - *****Test execution started*****
+00:30:37.320 [main] INFO  testCases.TC002_LoginPageTest - *****Test execution passed*****
+00:30:37.320 [main] INFO  testCases.TC002_LoginPageTest - ******Execution finished******
+00:44:53.322 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\T. prakash Rao\OneDrive\Documents\Selenium framework\pom\Master.xml"
+00:44:57.193 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+00:44:58.664 [main] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+00:44:59.252 [main] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+00:45:06.679 [main] INFO  testCases.TC001_RegistrationPageTest - message created successfully
+00:45:06.679 [main] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+00:45:09.479 [main] INFO  testCases.TC002_LoginPageTest - *****Test execution started*****
+00:45:14.779 [main] INFO  testCases.TC002_LoginPageTest - *****Test execution passed*****
+00:45:14.779 [main] INFO  testCases.TC002_LoginPageTest - ******Execution finished******

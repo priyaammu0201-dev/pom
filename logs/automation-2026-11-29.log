@@ -1,0 +1,39 @@
+22:57:00.489 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/sheetMetadata
+22:57:00.504 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:57:00.504 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:57:00.510 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/sheetMetadata
+22:57:00.522 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:57:00.523 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:57:00.529 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/sheetMetadata
+22:57:00.539 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:57:00.539 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:57:00.545 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/sheetMetadata
+22:57:00.554 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:57:00.556 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:57:00.560 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/sheetMetadata
+22:57:00.568 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:57:00.569 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:57:00.573 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/sheetMetadata
+22:57:00.647 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - *****Test execution started*****
+22:57:04.777 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - *****Test execution passed*****
+22:57:04.777 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - ******Execution finished******
+22:57:04.787 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - *****Test execution started*****
+22:57:11.743 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - *****Test execution passed*****
+22:57:11.744 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - ******Execution finished******
+22:57:11.744 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - *****Test execution started*****
+22:57:19.600 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - *****Test execution started*****
+22:57:27.428 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - *****Test execution passed*****
+22:57:27.429 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - ******Execution finished******
+22:57:27.433 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - *****Test execution started*****
+22:57:34.499 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - *****Test execution passed*****
+22:57:34.507 [TestNG-method=verify_login-1] INFO  testCases.TC003_DataDrivenTestTest - ******Execution finished******
+22:59:52.172 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\T. prakash Rao\OneDrive\Documents\Selenium framework\pom\grouping.xml"
+22:59:54.735 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+22:59:55.746 [main] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
+22:59:56.605 [main] INFO  testCases.TC001_RegistrationPageTest - *****password entered successfully*****
+22:59:58.968 [main] INFO  testCases.TC001_RegistrationPageTest - message created successfully
+22:59:58.968 [main] INFO  testCases.TC001_RegistrationPageTest - *****test execution finished*****
+23:00:00.655 [main] INFO  testCases.TC002_LoginPageTest - *****Test execution started*****
+23:02:52.909 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\T. prakash Rao\OneDrive\Documents\Selenium framework\pom\grouping.xml"
+23:02:55.749 [main] INFO  testCases.TC001_RegistrationPageTest - *****Test execution started*****
+23:02:56.939 [main] INFO  testCases.TC001_RegistrationPageTest - *****name entered successfully****
